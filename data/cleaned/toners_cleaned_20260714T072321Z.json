@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Tea Tree Water",
+    "price": 8.0,
+    "availability": "unknown",
+    "scraped_at": "2026-07-14 07:23:19"
+  },
+  {
+    "name": "Eau Roma Water",
+    "price": 8.0,
+    "availability": "unknown",
+    "scraped_at": "2026-07-14 07:23:19"
+  },
+  {
+    "name": "Breath of Fresh Air",
+    "price": 8.0,
+    "availability": "unknown",
+    "scraped_at": "2026-07-14 07:23:19"
+  },
+  {
+    "name": "Dream Steam",
+    "price": 3.0,
+    "availability": "unknown",
+    "scraped_at": "2026-07-14 07:23:19"
+  }
+]

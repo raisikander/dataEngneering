@@ -1,0 +1,26 @@
+[
+  {
+    "raw_name": "Tea Tree Water",
+    "raw_price": "From £8.00 to £16.00£8.00 - £16.00",
+    "raw_availability": "in_stock",
+    "scraped_at": "2026-07-14 07:23:19"
+  },
+  {
+    "raw_name": "Eau Roma Water",
+    "raw_price": "From £8.00 to £16.00£8.00 - £16.00",
+    "raw_availability": "in_stock",
+    "scraped_at": "2026-07-14 07:23:19"
+  },
+  {
+    "raw_name": "Breath of Fresh Air",
+    "raw_price": "From £8.00 to £16.00£8.00 - £16.00",
+    "raw_availability": "in_stock",
+    "scraped_at": "2026-07-14 07:23:19"
+  },
+  {
+    "raw_name": "Dream Steam",
+    "raw_price": "£3.00",
+    "raw_availability": "in_stock",
+    "scraped_at": "2026-07-14 07:23:19"
+  }
+]
